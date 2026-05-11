@@ -1,0 +1,24 @@
+# 树叶分类训练配置（与 src/train.py 字段对应）
+# 用法：python src/train.py --do_train
+# 命令行参数可覆盖此处同名字段，例如：python src/train.py --do_train --lr 3e-4
+
+data_root: data
+train_csv: data/train.csv
+
+n_splits: 5
+fold_index: 0
+run_all_folds: true
+
+epochs: 10
+batch_size: 128
+num_workers: 4
+
+lr: 0.0005
+weight_decay: 0.0001
+
+# 分类骨干（与 src/models 下实现对应；当前 train.py 仅支持 resnet18）
+model: resnet18
+pretrained: true
+seed: 42
+
+output_dir: outputs

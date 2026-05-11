@@ -1,0 +1,75 @@
+# --- 数据（体积大，一般不纳入版本库）---
+data/
+# 若只想忽略图片/压缩包、仍跟踪 csv，可删除上一行 data/，改为例如：
+# data/images/
+# data/**/*.zip
+# data/raw/
+
+# --- 训练与推理输出 ---
+outputs/
+output/
+*.pth
+*.pt
+*.ckpt
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-wheel-metadata/
+
+# --- 虚拟环境 ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- 测试 / 类型检查 / 覆盖率 ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- 编辑器与系统 ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- 环境变量与密钥（勿提交）---
+.env
+.env.*
+!.env.example
+
+# --- 实验跟踪（若以后使用）---
+wandb/
+mlruns/
